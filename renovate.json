@@ -5,6 +5,13 @@
   ],
   "packageRules": [
     {
+      "description": "devcontainer stays on the supported PHP 8.4 runtime",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["php"],
+      "matchFileNames": [".devcontainer/Dockerfile"],
+      "allowedVersions": "/^8\\.4(\\.|$)/"
+    },
+    {
       "description": "compat/ and compose test/compat files reproduce legacy DB environments on purpose",
       "matchFileNames": [
         "compat/**",
